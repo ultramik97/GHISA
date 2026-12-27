@@ -1,0 +1,25 @@
+GHISA - diario di palestra (versione offline)
+
+PUBBLICARLA (una volta sola, da computer)
+1. Su github.com crea un repository pubblico, per esempio "ghisa".
+2. Carica tutti i file di questa cartella (Add file, Upload files) nella radice del repository.
+3. Settings, Pages, Source: Deploy from a branch, Branch: main, cartella / (root), Save.
+4. Dopo qualche minuto l'app risponde a https://TUONOME.github.io/ghisa/
+
+NON caricare dati-notion.json: contiene i tuoi carichi. Va importato solo dal telefono.
+
+INSTALLARLA
+iPhone, con Chrome o Safari: apri l'indirizzo, tocca Condividi (in Chrome e' vicino alla barra
+dell'indirizzo), poi Aggiungi alla schermata Home. Per le notifiche serve iOS 16.4 o successivo.
+Android, con Chrome: apri l'indirizzo, menu con i tre puntini, Installa app o Aggiungi a schermata Home.
+Poi aprila SEMPRE dall'icona. Su iPhone importa i dati dopo averla aperta dall'icona, non nel browser:
+le due memorie sono separate.
+
+PRIMO AVVIO
+1. Salva dati-notion.json sul telefono.
+2. Nell'app tocca "Importa i dati" e scegli quel file.
+3. In Dati, tocca "Attiva notifiche" e "Prova avviso".
+
+AGGIORNARLA
+Quando sostituisci i file, cambia il numero ghisa-5 nella prima riga di codice di sw.js.
+I dati salvati sul telefono restano. Fai comunque prima un backup da Dati.
